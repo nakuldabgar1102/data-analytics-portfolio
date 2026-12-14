@@ -1,11 +1,17 @@
 # Data Analytics Portfolio
 
-BCA graduate (2026) from Indus University, Ahmedabad. This repository documents my hands-on learning and project work in SQL, Power BI and Tableau.
+BCA graduate (2026) from Indus University, Ahmedabad. Pursuing Data Analyst internships in Ahmedabad. This repository documents my hands-on learning and project work in SQL, Power BI and Tableau.
 
-> **Project context:** Most projects listed here were completed from course-provided tasks and datasets while learning through CWH/Fingertips. They are guided learning projects, not presented as independent client or workplace projects. Findings will be added only after each analysis is reviewed.
+## Project Context
 
-## SQL
+Most projects listed here were completed from course-provided tasks and datasets while learning through CWH/Fingertips. They are guided learning projects, not presented as independent client or workplace projects. Findings will be added only after each analysis is reviewed and validated.
 
+## SQL Portfolio
+
+### E-commerce Sales Analysis
+[SQL E-commerce Sales Analysis](https://github.com/nakuldabgar1102/data-analytics-portfolio/tree/main/sql/ecommerce-sales-analysis) — MySQL schema and analysis queries for e-commerce sales data. This is a course-guided project that should be locally executed and validated before drawing conclusions. The SQL scripts are being cleaned and checked before individual public source files are added.
+
+### Additional SQL Course Projects
 - **Airbnb Listings & Booking Analysis** — SQL exercises across listings and booking details, including host, neighbourhood, room type, price and availability questions.
 - **Blinkit Grocery Sales Analysis** — SQL queries on item identifiers, fat content, item type, visibility, outlet location and sales.
 - **FIFA World Cup 2022 Analysis** — queries on group-stage and team statistics, wins, goals, possession, player usage and performance measures.
@@ -15,18 +21,16 @@ BCA graduate (2026) from Indus University, Ahmedabad. This repository documents 
 - **Uber Rides Analysis** — rides, drivers and passengers; pickup locations, fares, durations, payment methods and driver/passenger summaries.
 - **Spotify Playlist Database** — relational schema for users, playlists, tracks and playlist-track relationships.
 
-*SQL scripts are being cleaned and checked before individual public source files are added. The source archive includes some unfinished or incorrect queries, so they are not represented as fully validated yet.*
+## Power BI Projects
 
-## Power BI
-
-- **Hotel Revenue & Occupancy** — dashboard file and supporting hotel, booking, calendar, customer and room datasets; task pages Q3–Q23 plus a dashboard page.
+- **Hotel Revenue & Occupancy** — dashboard file and supporting hotel, booking, calendar, customer and room datasets.
 - **Netflix Analysis** — dashboard file, Netflix CSV dataset, task pages and a dashboard page.
 - **Google Play Store Analysis** — dashboard file, apps and reviews workbooks, task pages and a dashboard page.
-- **Spotify Analysis** — dashboard file, artists and tracks datasets, task pages and a dashboard page. The PBIX is over GitHub's standard 100 MB file limit, so it is not attached here.
+- **Spotify Analysis** — dashboard file, artists and tracks datasets, task pages and a dashboard page.
 
-*The PBIX files are present in my local course archive. Their internal report structures were inspected, but visual rendering and measure-by-measure validation have not yet been completed.*
+Note: The PBIX files are over GitHub's standard 100 MB file limit, so they are not attached here. The PBIX files are present in my local course archive. Their internal report structures were inspected, but visual rendering and measure-by-measure validation have not yet been completed.
 
-## Tableau
+## Tableau Projects
 
 - **Olympic Success Analysis** — packaged workbook with 16 question worksheets, a dashboard and a story; country and athlete datasets are included in the course archive.
 - **Blinkit Business Insights** — packaged workbook with 11 question worksheets, a dashboard and a story.
@@ -34,22 +38,30 @@ BCA graduate (2026) from Indus University, Ahmedabad. This repository documents 
 - **Zomato Analysis** — packaged workbook with question worksheets, a dashboard and a story.
 - **Data Analytics Live Project** — workbook with two dashboards covering job, company size, employment type, experience, salary, remote ratio and map views.
 
-*The Tableau workbook structures were inspected. Each visual still needs a final visual review before being described as fully polished.*
+Note: The Tableau workbook structures were inspected. Each visual still needs a final visual review before being described as fully polished.
 
-## Excel and Python
+## Skills Being Developed
 
-- **Excel:** course exercises and practice workbooks are available, but no standalone Excel analysis project is being claimed.
-- **Python:** basic coding exercises and small practice apps are available. I have not completed a Python data-analysis project yet.
+### Excel
+Course exercises and practice workbooks are available, but no standalone Excel analysis project is being claimed. Excel is listed as a skill being developed, not a completed portfolio project.
+
+### Python
+Basic coding exercises and small practice apps are available. I have not completed a Python data-analysis project yet. Python is listed as a skill being developed, not a completed portfolio project.
 
 ## Tools
 
-SQL • MySQL • Power BI • Tableau • Excel (learning/practice) • Python (learning/practice)
+**Portfolio/Project Tools:** SQL • MySQL • Power BI • Tableau
 
-## Next steps
+**Skills Being Developed:** Excel • Python
+
+## Next Steps
 
 - Add reviewed SQL source scripts and supporting datasets.
 - Add Power BI and Tableau screenshots and selected source files.
 - Add project-specific findings only after checking the results.
+- Complete local execution and validation of the e-commerce sales analysis.
 
-Profile: https://github.com/nakuldabgar1102
-LinkedIn: https://www.linkedin.com/in/nakul-dabgar-4735a2320/
+## Links
+
+- **Profile:** https://github.com/nakuldabgar1102
+- **LinkedIn:** https://www.linkedin.com/in/nakul-dabgar-4735a2320/
