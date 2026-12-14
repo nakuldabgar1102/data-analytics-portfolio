@@ -1,0 +1,35 @@
+RoomKey,room_type,meal_plan,car_parking_space
+1,Room_Type 1,Meal Plan 1,0
+2,Room_Type 1,Not Selected,0
+3,Room_Type 1,Meal Plan 2,0
+4,Room_Type 4,Meal Plan 1,0
+5,Room_Type 2,Meal Plan 1,0
+6,Room_Type 1,Not Selected,1
+7,Room_Type 6,Meal Plan 1,1
+8,Room_Type 1,Meal Plan 1,1
+9,Room_Type 6,Meal Plan 1,0
+10,Room_Type 4,Meal Plan 1,1
+11,Room_Type 5,Meal Plan 1,0
+12,Room_Type 7,Meal Plan 1,0
+13,Room_Type 4,Meal Plan 2,0
+14,Room_Type 4,Meal Plan 2,1
+15,Room_Type 1,Meal Plan 2,1
+16,Room_Type 7,Meal Plan 2,0
+17,Room_Type 5,Meal Plan 2,0
+18,Room_Type 4,Not Selected,0
+19,Room_Type 6,Meal Plan 2,0
+20,Room_Type 3,Not Selected,0
+21,Room_Type 2,Not Selected,0
+22,Room_Type 2,Meal Plan 2,0
+23,Room_Type 2,Meal Plan 1,1
+24,Room_Type 6,Not Selected,0
+25,Room_Type 3,Meal Plan 1,0
+26,Room_Type 5,Not Selected,0
+27,Room_Type 7,Not Selected,0
+28,Room_Type 5,Meal Plan 1,1
+29,Room_Type 1,Meal Plan 3,0
+30,Room_Type 6,Not Selected,1
+31,Room_Type 7,Meal Plan 1,1
+32,Room_Type 4,Meal Plan 3,1
+33,Room_Type 7,Meal Plan 3,0
+34,Room_Type 6,Meal Plan 2,1
